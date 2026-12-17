@@ -1,232 +1,350 @@
 <!DOCTYPE html>
-<html lang="ko"> 
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="개인 이력서와 학습 활동을 소개하는 페이지입니다.">
-  <title>개인 이력서</title>
-
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>㈜펜테크 건설보수</title>
+<meta name="claude:search" content="건설보수 기업 ㈜펜테크 홈페이지를 다시 설계한 대학 과제용 웹사이트입니다. 지붕·외벽·바닥 방수 공법, 시공 사례와 유튜브 영상, 회사 연혁과 특허, 자주 묻는 질문, 견적·협약 문의 양식을 담았습니다. 남색 로고 색과 파란 지붕 사진을 중심으로 한 기업 홈페이지 시안입니다.">
+<meta name="description" content="지붕·외벽·바닥 방수와 보수 전문 기업 ㈜펜테크. 경험에 데이터를 더하다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-  <header class="site-header" id="top">
-    <div class="container header-layout">
-      <div class="intro">
-        <p class="eyebrow">PERSONAL RESUME</p>
-        <h1>glmnkor58</h1>
-        <p class="affiliation">상명대학교 소프트웨어학과 1학년</p>
-        <p class="tagline">
-          데이터 분석과 AI를 활용해 비즈니스 문제를 해결하는 데 관심이 있습니다.
-        </p>
-      </div>
-
-      <a
-        class="github-link"
-        href="https://github.com/glmnkor58-ship-it"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GitHub 프로필 <span aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- 01. 실적 -->
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading">
-        <p class="eyebrow">01 / EXPERIENCE</p>
-        <h2 id="experience-title">실적</h2>
-        <p>프로젝트와 학습 활동을 시간순으로 정리했습니다.</p>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <caption class="visually-hidden">
-            실적 목록: 시기, 분류, 내용, 본인 역할
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">시기</th>
-              <th scope="col">분류</th>
-              <th scope="col">내용</th>
-              <th scope="col">본인 역할</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>2026.03</td>
-              <td><span class="tag">프로젝트</span></td>
-              <td>Apple Music·Spotify 고객 리뷰 딥러닝 분석</td>
-              <td>Google Colab 기반 리뷰 분석 및 결과 도출, 발표</td>
-            </tr>
-            <tr>
-              <td>2025.09</td>
-              <td><span class="tag">교육</span></td>
-              <td>「언어와 사회」 교양 수업 발표</td>
-              <td>발표 수행, 최종 성적 A</td>
-            </tr>
-            <tr>
-              <td>2024.09</td>
-              <td><span class="tag">프로젝트</span></td>
-              <td>「인간사랑의 이해」 팀 프로젝트</td>
-              <td>약 10명의 팀원 역할 분담 및 추가 자료 조사, 최종 발표 준비</td>
-            </tr>
-            <tr>
-              <td>2021.03</td>
-              <td><span class="tag">활동</span></td>
-              <td>고등학교 연극부 운영진</td>
-              <td>부원 의견 조율 및 활동 운영 지원</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <p class="note">실제 활동과 프로젝트 경험을 정리했습니다.</p>
-    </section>
-
-    <!-- 02. 수강 과목 -->
-    <section class="section" id="courses" aria-labelledby="courses-title">
-      <div class="section-heading">
-        <p class="eyebrow">02 / COURSES</p>
-        <h2 id="courses-title">2026년 2학기 수강 과목</h2>
-        <p>이번 학기에 수강 중인 과목입니다.</p>
-      </div>
-
-      <ul class="course-list">
-        <li>
-          <span>사고와 표현</span>
-          <span class="course-type liberal">교양</span>
+<div class="topbar" id="topbar">
+<aside class="event-strip" id="event-strip" aria-label="진행 중인 행사">
+  <div class="wrap">
+    <span class="tag">무료 진단</span>
+    <p><b>에어레카 출범 기념</b> 2027년 외벽 공사를 계획 중인 공동주택 50개 단지에 외벽 균열을 무료로 진단합니다</p>
+    <a href="cases.html#airreka">자세히 보기</a>
+    <button type="button" class="x" aria-label="안내 닫기">✕</button>
+  </div>
+</aside>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="㈜펜테크 Paint Technology" width="152" height="40"></a>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb">☰</button>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <ul class="gnb-list">
+        <li class="has-sub">
+          <a href="tech.html">공법소개</a>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-tech" aria-label="공법소개 하위 메뉴"></button>
+          <div class="sub" id="sub-tech">
+            <div class="sub-in">
+              <p class="sub-head"><strong>공법소개</strong><span>건물 부위에 맞는 방수 · 보수 공법</span></p>
+              <ul>
+                <li><a href="tech.html#roof">지붕</a></li>
+                <li><a href="tech.html#wall">외벽</a></li>
+                <li><a href="tech.html#floor">바닥</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
-        <li>
-          <span>경영통계2</span>
-          <span class="course-type major">전공</span>
+        <li class="has-sub">
+          <a href="cases.html">시공사례</a>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-cases" aria-label="시공사례 하위 메뉴"></button>
+          <div class="sub" id="sub-cases">
+            <div class="sub-in">
+              <p class="sub-head"><strong>시공사례</strong><span>현장에서 검증된 시공 실적</span></p>
+              <ul>
+                <li><a href="cases.html#roof">지붕</a></li>
+                <li><a href="cases.html#wall">외벽</a></li>
+                <li><a href="cases.html#floor">바닥</a></li>
+                <li><a href="cases.html#airreka">에어레카 진단</a></li>
+                <li><a href="cases.html#tv">영상</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
-        <li>
-          <span>경영데이터분석기초</span>
-          <span class="course-type major">전공</span>
+        <li class="has-sub">
+          <a href="about.html">회사소개</a>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-about" aria-label="회사소개 하위 메뉴"></button>
+          <div class="sub" id="sub-about">
+            <div class="sub-in">
+              <p class="sub-head"><strong>회사소개</strong><span>믿고 맡길 수 있는 근거</span></p>
+              <ul>
+                <li><a href="about.html#overview">회사 개요</a></li>
+                <li><a href="about.html#ceo">CEO 인사말</a></li>
+                <li><a href="about.html#history">연혁</a></li>
+                <li><a href="about.html#cert">특허·인증</a></li>
+                <li><a href="about.html#press">언론보도</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
-        <li>
-          <span>기술경영</span>
-          <span class="course-type major">전공</span>
+        <li class="has-sub">
+          <a href="contact.html#partners">협약안내</a>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-partner" aria-label="협약안내 하위 메뉴"></button>
+          <div class="sub" id="sub-partner">
+            <div class="sub-in">
+              <p class="sub-head"><strong>협약안내</strong><span>함께할 협력사를 모집합니다</span></p>
+              <ul>
+                <li><a href="contact.html#partners">협약사 찾기</a></li>
+                <li><a href="contact.html#partner">협약 문의</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
-        <li>
-          <a href="#weekly-practice">웹프로그래밍 및 AI에이전트활용</a>
-          <span class="course-type major">전공</span>
+        <li class="has-sub">
+          <a href="faq.html">고객지원</a>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-support" aria-label="고객지원 하위 메뉴"></button>
+          <div class="sub" id="sub-support">
+            <div class="sub-in">
+              <p class="sub-head"><strong>고객지원</strong><span>문의와 답변을 한곳에서</span></p>
+              <ul>
+                <li><a href="faq.html#faq">자주 묻는 질문</a></li>
+                <li><a href="faq.html#download">자료 다운로드</a></li>
+                <li><a href="contact.html#quote">견적 문의</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
       </ul>
-    </section>
-
-    <!-- 03. 주차별 실습 -->
-    <section
-      class="section"
-      id="weekly-practice"
-      aria-labelledby="weekly-title"
-    >
-      <div class="section-heading">
-        <p class="eyebrow">03 / WEB PROGRAMMING</p>
-        <h2 id="weekly-title">주차별 실습</h2>
-        <p>
-          완료한 주차에는 실제 실습 페이지를 연결하고,
-          아직 진행하지 않은 주차는 '예정'으로 표시합니다.
-        </p>
-      </div>
-
-<ol class="week-grid">
-  <!-- 1~7주차: 실습 완료, 클릭 가능 -->
-  <li>
-    <a href="week01.html" class="week-link">
-      <span class="week-number">01</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week02.html" class="week-link">
-      <span class="week-number">02</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week03.html" class="week-link">
-      <span class="week-number">03</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week04.html" class="week-link">
-      <span class="week-number">04</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week05.html" class="week-link">
-      <span class="week-number">05</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week06.html" class="week-link">
-      <span class="week-number">06</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-  <li>
-    <a href="week07.html" class="week-link">
-      <span class="week-number">07</span>
-      <span class="week-status completed">완료</span>
-    </a>
-  </li>
-
-  <!-- 8~15주차: 실습 예정, 링크 없음 -->
-  <li>
-    <span class="week-number">08</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">09</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">10</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">11</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">12</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">13</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">14</span>
-    <span class="week-status planned">예정</span>
-  </li>
-  <li>
-    <span class="week-number">15</span>
-    <span class="week-status planned">예정</span>
-  </li>
-</ol>
-
-<div class="legend">
-  <span class="week-status completed">실습 완료</span>
-  <span class="week-status planned">예정</span>
+    </nav>
+    <a class="btn main" href="contact.html#quote">견적·상담 문의</a>
+    <nav class="lang" aria-label="언어 선택"><a href="index.html" aria-current="true">KO</a><a href="en/index.html" lang="en" hreflang="en">EN</a></nav>
+  </div>
+</header>
 </div>
-
+<main>
+<section class="hero" id="hero" aria-label="첫 화면">
+  <div class="hero-stage">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-layer hero-intro hero-slides" aria-roledescription="carousel" aria-label="주요 소식">
+      <div class="slide s-event is-on" role="group" aria-roledescription="slide" aria-label="1 / 3" style="--img:url(../images/airreka-drone.jpg)">
+        <div class="slide-bg" aria-hidden="true"></div>
+        <p class="mark" aria-hidden="true">AIREKA</p>
+        <div class="wrap slide-in">
+          <p class="sub"><span class="pill">무료 진단</span> 에어레카 출범 기념</p>
+          <h2>외벽 균열,<br>무료로 진단해 드립니다</h2>
+          <p class="lead">2027년 외벽 공사를 계획 중인 공동주택 50개 단지 · 2027년 2월 28일 마감</p>
+          <div class="acts">
+            <a class="btn main" href="https://pf.kakao.com/_KAxieX" target="_blank" rel="noopener">무료 진단 신청하기</a>
+            <a class="btn ghost play" href="https://www.youtube.com/watch?v=XQ4YYhC5gVc" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> 안내 영상 보기</a>
+          </div>
+        </div>
+      </div>
+      <div class="slide s-brand" role="group" aria-roledescription="slide" aria-label="2 / 3" style="--img:url(../images/hero-apartments.jpg)">
+        <div class="slide-bg" aria-hidden="true"></div>
+        <p class="mark" aria-hidden="true">PENTECH</p>
+        <div class="wrap slide-in">
+          <p class="sub">민원은 줄이고, 책임은 분명하게</p>
+          <h1>경험에 데이터를 더하다</h1>
+          <p class="lead">지붕·외벽·바닥의 방수와 보수, 2007년부터 건설보수 한 길을 걸어온 ㈜펜테크입니다.</p>
+          <div class="acts">
+            <a class="btn main" href="contact.html">상담·견적 문의</a>
+          </div>
+        </div>
+      </div>
+      <div class="slide s-tech" role="group" aria-roledescription="slide" aria-label="3 / 3" style="--img:url(../images/roof-samcheok.jpg)">
+        <div class="slide-bg" aria-hidden="true"></div>
+        <p class="mark" aria-hidden="true">SINCE 2007</p>
+        <div class="wrap slide-in">
+          <p class="sub">지붕 · 외벽 · 바닥</p>
+          <h2>특허 13건의 공법으로<br>건물을 지킵니다</h2>
+          <p class="lead">루프가드 · 월터가드 · 펜터가드, 부위에 맞는 공법을 선택해 시공합니다.</p>
+          <div class="acts">
+            <a class="btn main" href="tech.html">공법 보기</a>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="sl-arrow prev" aria-label="이전 소식"></button>
+      <button type="button" class="sl-arrow next" aria-label="다음 소식"></button>
+      <div class="sl-ctrl">
+        <span class="sl-dots"><button type="button" aria-label="1번 소식" aria-current="true"></button><button type="button" aria-label="2번 소식"></button><button type="button" aria-label="3번 소식"></button></span>
+        <button type="button" class="sl-pause" aria-label="자동 넘김 멈추기"></button>
+      </div>
+    </div>
+    <div class="hero-layer hero-find" id="find">
+      <div class="wrap">
+        <p class="sub">경험에 데이터를 더하다</p>
+        <h2 id="find-h">무엇을 찾으시나요?</h2>
+        <form class="search" id="site-search" action="faq.html" method="get" role="search" aria-labelledby="find-h">
+          <label for="site-q" class="sr">검색어</label>
+          <input type="search" id="site-q" name="q" placeholder="예: 옥상 누수, 외벽 균열, 주차장 냄새">
+          <button class="btn main" type="submit">찾기</button>
+        </form>
+        <nav class="symptoms" aria-label="증상별 공법 찾기">
+          <p class="sym-label">증상별 공법 찾기</p>
+          <a href="tech.html#roof"><span class="sym-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M12 13c-1.3 1.6-2 2.7-2 3.6a2 2 0 0 0 4 0c0-.9-.7-2-2-3.6z"/></svg></span><span class="sym-t"><b>옥상·지붕 누수</b><small>루프가드</small></span></a>
+          <a href="tech.html#wall"><span class="sym-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/><path d="M13 4l-2 4 2 3-2 3 1 3"/></svg></span><span class="sym-t"><b>외벽 균열</b><small>월터가드</small></span></a>
+          <a href="tech.html#floor"><span class="sym-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 16l1.5-5h11L19 16z"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/><path d="M9 8l3-4 3 4"/></svg></span><span class="sym-t"><b>주차장 바닥 손상</b><small>펜터가드 외 2종</small></span></a>
+        </nav>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#find">SCROLL ↓</a>
+  </div>
 </section>
 
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-layout">
-      <p>학습과 프로젝트 기록</p>
-      <p>최종 수정일: 2026-10-23</p>
+<section class="lanes-band" aria-labelledby="lanes-h">
+  <div class="wrap lanes-head reveal">
+    <span class="kicker">펜테크가 하는 일</span>
+    <h2 id="lanes-h">지붕 · 외벽 · 바닥, 부위별 전문 공법</h2>
+  </div>
+  <div class="lanes">
+    <div class="lane" style="--img:url(../images/roof-samcheok.jpg)">
+      <span class="where">지붕·옥상</span>
+      <h3><a class="lane-link" href="tech.html#roof">루프가드</a></h3>
+      <p>옥상 누수, 균열, 방수층 들뜸이 반복될 때</p>
+      <span class="lane-btns"><span class="more" aria-hidden="true">+ 자세히 보기</span><a class="lane-quote" href="contact.html?part=roof#quote">이 공법으로 견적 문의</a></span>
     </div>
-  </footer>
+    <div class="lane" style="--img:url(../images/wall-dmc.jpg)">
+      <span class="where">외벽</span>
+      <h3><a class="lane-link" href="tech.html#wall">월터가드</a></h3>
+      <p>외벽 균열, 빗물 침투, 도장 들뜸이 걱정될 때</p>
+      <span class="lane-btns"><span class="more" aria-hidden="true">+ 자세히 보기</span><a class="lane-quote" href="contact.html?part=wall#quote">이 공법으로 견적 문의</a></span>
+    </div>
+    <div class="lane" style="--img:url(../images/floor-parking.jpg)">
+      <span class="where">바닥·주차장</span>
+      <h3><a class="lane-link" href="tech.html#floor">펜터가드 외 2종</a></h3>
+      <p>지하주차장 분진, 타이어 자국, 미끄럼이 문제일 때</p>
+      <span class="lane-btns"><span class="more" aria-hidden="true">+ 자세히 보기</span><a class="lane-quote" href="contact.html?part=floor#quote">이 공법으로 견적 문의</a></span>
+    </div>
+  </div>
+</section>
+
+<section class="band navy" aria-labelledby="proof-h">
+  <div class="wrap reveal">
+    <span class="kicker">믿고 맡길 수 있는 근거</span>
+    <h2 id="proof-h">숫자와 특허로 증명하는 기술</h2>
+    <p class="lead">13건의 특허를 바탕으로 한 루프가드·차열방수·외벽방수도장 기술로 노후 건축물을 되살립니다.</p>
+    <div class="stats" role="list" aria-label="숫자로 보는 펜테크 기술">
+      <a role="listitem" href="tech.html#roof"><b><span class="num">618</span><small>%</small></b><span>방수층이 끊어지기 전까지 늘어나는 비율</span><em>루프가드 중도 · 기준 300% 이상</em></a>
+      <a role="listitem" href="tech.html#roof"><b><span class="num">10</span><small>년 이상</small></b><span>복합 시트 공법의 내구성</span><em>일반 우레탄 방수는 3~5년</em></a>
+      <a role="listitem" href="tech.html#roof"><b><span class="num">약 15</span><small>℃</small></b><span>차열 상도를 칠한 지붕의 표면 온도 차이</span><em>열화상 카메라 비교 시험</em></a>
+      <a role="listitem" href="tech.html#wall"><b><span class="num">500</span><small>시간</small></b><span>촉진 내후성 시험 뒤에도 이상 없음</span><em>월터가드 시험성적 · 모든 항목 합격</em></a>
+    </div>
+    <div class="proof">
+      <a href="about.html#history"><b>2007년</b><span>㈜펜테크 설립</span></a>
+      <a href="about.html#cert"><b>특허 13건</b><span>방수 공법과 건물 외관 검사</span></a>
+      <a href="about.html#cert"><b>환경표지 인증</b><span>루프가드 프리미엄, 폴리우레아, 도막형바닥재</span></a>
+      <a href="about.html#history"><b>LH 우수 신기술</b><span>2016년 선정</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="event-h">
+  <div class="wrap">
+    <a class="event reveal" href="cases.html#airreka">
+      <img src="images/airreka-drone.jpg" alt="드론이 아파트 외벽을 촬영하며 균열을 분석하는 장면" loading="lazy">
+      <div>
+        <span class="tag">에어레카 출범 기념 · 무료 진단</span>
+        <h2 id="event-h">공동주택 50개 단지, 외벽 균열을 무료로 진단합니다</h2>
+        <p>2027년 외벽 재도장이나 균열 보수를 계획 중인 단지가 대상입니다. 드론으로 찍고 AI가 분석해, 균열 위치와 상태를 3D 화면으로 보여드립니다.</p>
+        <span class="more">+ 자세히 보기</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="band soft" aria-labelledby="tv-h">
+  <div class="wrap reveal">
+    <span class="kicker">유튜브 옥상남TV</span>
+    <h2 id="tv-h">자주 묻는 문제를 현장 영상으로 설명합니다</h2>
+    <p class="lead">대표가 직접 현장에서 누수 원인과 시공 과정을 설명합니다.</p>
+    <div class="videos" id="video-picks"></div>
+    <div class="channel">
+      <p><b>옥상남TV 채널</b> 현장 영상을 꾸준히 공개하고 있습니다. <a href="cases.html#tv">문제별 영상 더 보기</a></p>
+      <a class="btn main" href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">▶ 유튜브 채널 바로가기</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="partner-h">
+  <div class="wrap split reveal">
+    <div>
+      <span class="kicker">협약사 모집</span>
+      <h2 id="partner-h">펜테크 공법으로 함께 시공할 파트너를 찾습니다</h2>
+      <p class="lead">서울, 경기, 부산, 인천 등 전국의 시공 기업이 펜테크와 협약을 맺고 함께하고 있습니다.</p>
+      <a class="btn line" href="contact.html#partner" style="color:var(--navy)">협약 문의하기</a>
+    </div>
+    <img src="images/hero-apartments.jpg" alt="파란 지붕이 이어진 아파트 단지 전경" loading="lazy" style="aspect-ratio:16/10;object-fit:cover">
+  </div>
+</section>
+
+</main>
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>건물 보수, 진단부터 펜테크와 함께하십시오</h2>
+      <p>지붕·외벽·바닥 어디든 상태를 알려주시면 맞는 공법을 안내해 드립니다.</p>
+    </div>
+    <div class="acts">
+      <a class="btn white" href="contact.html#quote">견적 문의 남기기</a>
+      <a class="btn line" href="tel:1599-7041">전화 1599-7041</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-menu" aria-label="하단 메뉴">
+      <div class="fm-col">
+        <h2 class="fm-h"><a class="fm-link" href="tech.html">공법소개</a><button type="button" class="fm-btn" aria-expanded="false" aria-controls="fm-tech">공법소개</button></h2>
+        <ul class="fm-list" id="fm-tech">
+          <li><a href="tech.html#roof">지붕</a></li>
+          <li><a href="tech.html#wall">외벽</a></li>
+          <li><a href="tech.html#floor">바닥</a></li>
+        </ul>
+      </div>
+      <div class="fm-col">
+        <h2 class="fm-h"><a class="fm-link" href="cases.html">시공사례</a><button type="button" class="fm-btn" aria-expanded="false" aria-controls="fm-cases">시공사례</button></h2>
+        <ul class="fm-list" id="fm-cases">
+          <li><a href="cases.html#roof">지붕</a></li>
+          <li><a href="cases.html#wall">외벽</a></li>
+          <li><a href="cases.html#floor">바닥</a></li>
+          <li><a href="cases.html#airreka">에어레카 진단</a></li>
+          <li><a href="cases.html#tv">영상</a></li>
+        </ul>
+      </div>
+      <div class="fm-col">
+        <h2 class="fm-h"><a class="fm-link" href="about.html">회사소개</a><button type="button" class="fm-btn" aria-expanded="false" aria-controls="fm-about">회사소개</button></h2>
+        <ul class="fm-list" id="fm-about">
+          <li><a href="about.html#overview">회사 개요</a></li>
+          <li><a href="about.html#ceo">CEO 인사말</a></li>
+          <li><a href="about.html#history">연혁</a></li>
+          <li><a href="about.html#cert">특허·인증</a></li>
+          <li><a href="about.html#press">언론보도</a></li>
+        </ul>
+      </div>
+      <div class="fm-col">
+        <h2 class="fm-h"><a class="fm-link" href="contact.html#partners">협약안내</a><button type="button" class="fm-btn" aria-expanded="false" aria-controls="fm-partner">협약안내</button></h2>
+        <ul class="fm-list" id="fm-partner">
+          <li><a href="contact.html#partners">협약사 찾기</a></li>
+          <li><a href="contact.html#partner">협약 문의</a></li>
+        </ul>
+      </div>
+      <div class="fm-col">
+        <h2 class="fm-h"><a class="fm-link" href="faq.html">고객지원</a><button type="button" class="fm-btn" aria-expanded="false" aria-controls="fm-support">고객지원</button></h2>
+        <ul class="fm-list" id="fm-support">
+          <li><a href="faq.html#faq">자주 묻는 질문</a></li>
+          <li><a href="faq.html#download">자료 다운로드</a></li>
+          <li><a href="contact.html#quote">견적 문의</a></li>
+        </ul>
+      </div>
+    </nav>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="㈜펜테크" width="137" height="36"></a>
+    <dl>
+      <dt>본사 &amp; 기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd>
+      <dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd>
+      <dt>고객문의</dt><dd>1599-7041</dd>
+    </dl>
+    <div class="sns">
+      <div class="sns-icons">
+        <a class="sns-blog" href="https://blog.naver.com/p5727804" target="_blank" rel="noopener" title="네이버 블로그"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.5 3.5h5.2l4.9 8.4V3.5h4.9v17h-5.2l-4.9-8.4v8.4H4.5z"/></svg><span class="sr">네이버 블로그</span></a>
+        <a class="sns-yt" href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener" title="유튜브 옥상남TV"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M5.5 4.5h13a4.5 4.5 0 0 1 4.5 4.5v6a4.5 4.5 0 0 1-4.5 4.5h-13A4.5 4.5 0 0 1 1 15V9a4.5 4.5 0 0 1 4.5-4.5zM9.8 8.6v6.8l5.8-3.4z"/></svg><span class="sr">유튜브 옥상남TV</span></a>
+      </div>
+      <a href="contact.html#partner">협약 문의</a>
+    </div>
+    <p class="copy">Copyright 펜테크. All rights reserved. · 본 사이트는 ㈜펜테크 홈페이지 리디자인 학생 프로젝트이며, 공식 사이트가 아닙니다.</p>
+  </div>
+</footer>
+<button type="button" class="to-top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<nav class="quick" aria-label="빠른 상담">
+  <a class="q-tel" href="tel:1599-7041" aria-label="전화 상담 1599-7041" title="전화 상담 1599-7041"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></span></a>
+  <a class="q-ask" href="contact.html#quote"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.3-.2 1.3-.8 2.6-1.8 3.6 2.1-.1 4-1 5.3-2.2.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg></span>상담문의</a>
+</nav>
+<script src="js/main.js"></script>
 </body>
 </html>
